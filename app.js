@@ -10,7 +10,7 @@
    * draft instead of simulating a server save.
    */
   const WAITLIST_ENDPOINT = "";
-  const CONTACT_EMAIL = "yumikasoftware@gmail.com";
+  const CONTACT_EMAIL = "support@yumikasoftware.com";
   const THEME_KEY = "motofolio-color-scheme";
   const LANG_KEY = "motofolio-lang";
   const GAUGE_ARC_LEN = 375.25;
@@ -34,9 +34,9 @@
     en: {
       wl_sending: "Sending your request…",
       wl_success: "Thanks. Your waitlist request was received. We will only email you about Motofolio beta and launch updates.",
-      wl_error_send: "Could not send right now. Please try again or email yumikasoftware@gmail.com directly.",
+      wl_error_send: "Could not send right now. Please try again or email support@yumikasoftware.com directly.",
       wl_mailto_intro: "The live waitlist form endpoint is not connected yet, so nothing was saved to a server. Open your email app with a pre-filled draft to finish joining:",
-      wl_mailto_cta: "Open email draft to yumikasoftware@gmail.com",
+      wl_mailto_cta: "Open email draft to support@yumikasoftware.com",
       wl_subject: "Motofolio Beta / Waitlist",
       wl_invalid_summary: "Please review the highlighted fields before submitting.",
       wl_none: "None selected",
@@ -64,9 +64,9 @@
     id: {
       wl_sending: "Mengirim permintaan Anda…",
       wl_success: "Terima kasih. Permintaan daftar tunggu Anda sudah diterima. Kami hanya mengirim email terkait beta dan peluncuran Motofolio.",
-      wl_error_send: "Belum dapat mengirim saat ini. Silakan coba lagi atau kirim email langsung ke yumikasoftware@gmail.com.",
+      wl_error_send: "Belum dapat mengirim saat ini. Silakan coba lagi atau kirim email langsung ke support@yumikasoftware.com.",
       wl_mailto_intro: "Endpoint formulir daftar tunggu belum terhubung, jadi belum ada data yang disimpan ke server. Buka aplikasi email Anda dengan draf yang sudah terisi untuk melanjutkan:",
-      wl_mailto_cta: "Buka draf email ke yumikasoftware@gmail.com",
+      wl_mailto_cta: "Buka draf email ke support@yumikasoftware.com",
       wl_subject: "Beta / Daftar Tunggu Motofolio",
       wl_invalid_summary: "Mohon periksa kolom yang ditandai sebelum mengirim.",
       wl_none: "Tidak dipilih",
@@ -271,14 +271,14 @@
       wl_v_ev: "Electric Vehicle (EV)",
       wl_tester_label: "I can help test the Android beta for 14 days on Google Play.",
       wl_submit: "Join Waitlist",
-      wl_direct: "Prefer email? Write directly to yumikasoftware@gmail.com.",
+      wl_direct: "Prefer email? Write directly to support@yumikasoftware.com.",
       footer_copy: "© 2026 Yumika Software. Motofolio is in pre-launch development.",
       footer_privacy: "Privacy Policy",
       footer_terms: "Terms of Use",
       nav_home: "Home",
       nav_terms: "Terms",
       priv_title: "Privacy Policy",
-      priv_meta: "Effective date: December 29, 2026 · Controller: Yumika Software · Contact: yumikasoftware@gmail.com",
+      priv_meta: "Effective date: December 29, 2026 · Controller: Yumika Software · Contact: privacy@yumikasoftware.com",
       priv_intro: "Motofolio is developed by Yumika Software as a local-first vehicle service book, fuel/EV charging log, and document reminder application for Android and iOS. This policy explains what data is processed on your device, when optional cloud backup is used, and your rights under Indonesia's Personal Data Protection Law (UU PDP) and the GDPR.",
       priv_h1: "1. Data You Store in the App",
       priv_p1: "Vehicle profiles, odometer readings, service records, fuel or EV charging logs, part warranties, document expiry dates, optional receipt/document photos, and notes are stored locally on your device in an internal SQLite database. Yumika Software does not operate a server that collects or reads your vehicle logs in v1.0.",
@@ -296,11 +296,11 @@
       priv_h6: "6. Data Purchases & Billing",
       priv_p6: "Optional Pro purchases are processed exclusively by Google Play Billing or Apple StoreKit. Yumika Software never receives or stores your payment card details.",
       priv_h7: "7. Retention, Export & Deletion Rights",
-      priv_p7: "You control your data directly inside the app: you may export a CSV copy, delete individual vehicles or logs, remove your Google Drive backup from Drive settings or inside the app, and revoke Google account access anytime via Google Account security settings. For waitlist deletion or privacy inquiries under UU PDP or GDPR, email yumikasoftware@gmail.com.",
+      priv_p7: "You control your data directly inside the app: you may export a CSV copy, delete individual vehicles or logs, remove your Google Drive backup from Drive settings or inside the app, and revoke Google account access anytime via Google Account security settings. For waitlist deletion or privacy inquiries under UU PDP or GDPR, email privacy@yumikasoftware.com.",
       priv_h8: "8. Changes to This Policy",
       priv_p8: "If future updates introduce opt-in features such as Cloud Sync, Family Garage, or Manual Trip GPS (v1.1+), this policy will be updated clearly before those features launch, with updated effective dates and clear consent prompts inside the app.",
       terms_title: "Terms of Use",
-      terms_meta: "Effective date: December 29, 2026 · Publisher: Yumika Software · Contact: yumikasoftware@gmail.com",
+      terms_meta: "Effective date: December 29, 2026 · Publisher: Yumika Software · Contact: support@yumikasoftware.com",
       terms_intro: "By using the Motofolio website or mobile application provided by Yumika Software, you agree to these Terms of Use.",
       terms_h1: "1. Informational Maintenance Tool Only",
       terms_p1: "Motofolio provides personal record-keeping, preset maintenance intervals, rolling odometer forecasts, anomaly alerts, and an offline dashboard warning-light reference for informational convenience only. It does not replace your vehicle manufacturer's owner manual, official inspection/tax agencies, or advice from a qualified mechanic. Always verify safety-critical repairs, fluid specifications, and legal renewal deadlines independently.",
@@ -315,7 +315,7 @@
       terms_h5: "5. Acceptable Use",
       terms_p5: "Do not misuse Motofolio to submit unlawful content, reverse-engineer license checks, or falsely represent a self-logged PDF export as a manufacturer- or government-certified document.",
       terms_h6: "6. Limitation of Liability & Contact",
-      terms_p6: "Motofolio is provided \"as is\" without warranties of uninterrupted reminders (mobile OS battery restrictions may delay local notifications). To the maximum extent permitted by applicable law, Yumika Software is not liable for indirect losses, late tax fines, or mechanical failures. Questions about these terms can be sent to yumikasoftware@gmail.com.",
+      terms_p6: "Motofolio is provided \"as is\" without warranties of uninterrupted reminders (mobile OS battery restrictions may delay local notifications). To the maximum extent permitted by applicable law, Yumika Software is not liable for indirect losses, late tax fines, or mechanical failures. Questions about these terms can be sent to support@yumikasoftware.com.",
     },
     id: {
       skip_link: "Loncat ke konten utama",
@@ -494,14 +494,14 @@
       wl_v_ev: "Kendaraan Listrik (EV)",
       wl_tester_label: "Saya bersedia membantu uji beta Android selama 14 hari di Google Play.",
       wl_submit: "Gabung Daftar Tunggu",
-      wl_direct: "Lebih suka email? Kirim langsung ke yumikasoftware@gmail.com.",
+      wl_direct: "Lebih suka email? Kirim langsung ke support@yumikasoftware.com.",
       footer_copy: "© 2026 Yumika Software. Motofolio sedang dalam tahap pengembangan pra-rilis.",
       footer_privacy: "Kebijakan Privasi",
       footer_terms: "Ketentuan Penggunaan",
       nav_home: "Beranda",
       nav_terms: "Ketentuan",
       priv_title: "Kebijakan Privasi",
-      priv_meta: "Tanggal berlaku: 29 Desember 2026 · Pengendali data: Yumika Software · Kontak: yumikasoftware@gmail.com",
+      priv_meta: "Tanggal berlaku: 29 Desember 2026 · Pengendali data: Yumika Software · Kontak: privacy@yumikasoftware.com",
       priv_intro: "Motofolio dikembangkan oleh Yumika Software sebagai aplikasi buku servis kendaraan, catatan BBM/pengisian EV, dan pengingat dokumen berbasis local-first untuk Android dan iOS. Kebijakan ini menjelaskan data yang diproses di perangkat Anda, saat cadangan cloud opsional digunakan, serta hak Anda berdasarkan UU Pelindungan Data Pribadi (UU PDP) dan GDPR.",
       priv_h1: "1. Data yang Anda Simpan di Aplikasi",
       priv_p1: "Profil kendaraan, bacaan odometer, catatan servis, log BBM atau pengisian EV, garansi suku cadang, tanggal kedaluwarsa dokumen, foto struk/dokumen opsional, dan catatan disimpan secara lokal di perangkat Anda pada basis data SQLite internal. Pada v1.0, Yumika Software tidak mengoperasikan server yang mengumpulkan atau membaca catatan kendaraan Anda.",
@@ -519,11 +519,11 @@
       priv_h6: "6. Pembelian & Penagihan",
       priv_p6: "Pembelian Pro opsional diproses sepenuhnya oleh Google Play Billing atau Apple StoreKit. Yumika Software tidak pernah menerima atau menyimpan rincian kartu pembayaran Anda.",
       priv_h7: "7. Retensi, Ekspor & Hak Penghapusan",
-      priv_p7: "Anda mengendalikan data langsung dari dalam aplikasi: Anda dapat mengekspor salinan CSV, menghapus kendaraan atau catatan satuan, menghapus cadangan Google Drive lewat pengaturan Drive atau dari aplikasi, serta mencabut akses akun Google kapan saja melalui pengaturan keamanan Akun Google. Untuk penghapusan daftar tunggu atau pertanyaan privasi sesuai UU PDP atau GDPR, hubungi yumikasoftware@gmail.com.",
+      priv_p7: "Anda mengendalikan data langsung dari dalam aplikasi: Anda dapat mengekspor salinan CSV, menghapus kendaraan atau catatan satuan, menghapus cadangan Google Drive lewat pengaturan Drive atau dari aplikasi, serta mencabut akses akun Google kapan saja melalui pengaturan keamanan Akun Google. Untuk penghapusan daftar tunggu atau pertanyaan privasi sesuai UU PDP atau GDPR, hubungi privacy@yumikasoftware.com.",
       priv_h8: "8. Perubahan Kebijakan",
       priv_p8: "Jika pembaruan mendatang menghadirkan fitur opt-in seperti Cloud Sync, Garasi Keluarga, atau GPS Perjalanan Manual (v1.1+), kebijakan ini akan diperbarui secara jelas sebelum fitur tersebut diluncurkan, lengkap dengan tanggal berlaku terbaru dan konfirmasi persetujuan di dalam aplikasi.",
       terms_title: "Ketentuan Penggunaan",
-      terms_meta: "Tanggal berlaku: 29 Desember 2026 · Penerbit: Yumika Software · Kontak: yumikasoftware@gmail.com",
+      terms_meta: "Tanggal berlaku: 29 Desember 2026 · Penerbit: Yumika Software · Kontak: support@yumikasoftware.com",
       terms_intro: "Dengan menggunakan situs web atau aplikasi seluler Motofolio yang disediakan oleh Yumika Software, Anda menyetujui Ketentuan Penggunaan ini.",
       terms_h1: "1. Alat Catatan Informatif Saja",
       terms_p1: "Motofolio menyediakan pencatatan pribadi, preset interval perawatan, prediksi laju odometer, peringatan anomali, dan referensi lampu indikator dasbor offline hanya untuk kemudahan informasi. Aplikasi ini tidak menggantikan buku panduan pabrikan, instansi pajak/inspeksi resmi, atau saran mekanik berkualifikasi. Selalu verifikasi perbaikan terkait keselamatan, spesifikasi fluida, dan tenggat pajak secara mandiri.",
@@ -538,7 +538,7 @@
       terms_h5: "5. Penggunaan yang Diperbolehkan",
       terms_p5: "Dilarang menyalahgunakan Motofolio untuk menyimpan konten melanggar hukum, melakukan rekayasa balik terhadap pemeriksaan lisensi, atau mengklaim PDF ekspor catatan mandiri sebagai dokumen tersertifikasi pabrikan maupun pemerintah.",
       terms_h6: "6. Batasan Tanggung Jawab & Kontak",
-      terms_p6: "Motofolio disediakan \"sebagaimana adanya\" tanpa jaminan pengingat tanpa gangguan (pembatasan baterai OS seluler dapat menunda notifikasi lokal). Sejauh diizinkan oleh hukum yang berlaku, Yumika Software tidak bertanggung jawab atas kerugian tidak langsung, denda keterlambatan pajak, atau kerusakan mekanis. Pertanyaan terkait ketentuan ini dapat dikirim ke yumikasoftware@gmail.com.",
+      terms_p6: "Motofolio disediakan \"sebagaimana adanya\" tanpa jaminan pengingat tanpa gangguan (pembatasan baterai OS seluler dapat menunda notifikasi lokal). Sejauh diizinkan oleh hukum yang berlaku, Yumika Software tidak bertanggung jawab atas kerugian tidak langsung, denda keterlambatan pajak, atau kerusakan mekanis. Pertanyaan terkait ketentuan ini dapat dikirim ke support@yumikasoftware.com.",
     },
   };
 
@@ -567,8 +567,8 @@
 
   function detectPageKey() {
     const path = window.location.pathname.toLowerCase();
-    if (path.endsWith("/privacy.html") || path.endsWith("privacy.html")) return "privacy";
-    if (path.endsWith("/terms.html") || path.endsWith("terms.html")) return "terms";
+    if (/(?:^|\/)privacy(?:\/|\/index\.html|\.html)?$/.test(path)) return "privacy";
+    if (/(?:^|\/)terms(?:\/|\/index\.html|\.html)?$/.test(path)) return "terms";
     return "index";
   }
 

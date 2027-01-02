@@ -19,19 +19,19 @@
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
   <link rel="icon" type="image/png" sizes="512x512" href="./assets/icon.png">
   <link rel="apple-touch-icon" href="./assets/icon.png">
-  <link rel="canonical" href="https://yum1k4.github.io/motofolio/">
+  <link rel="canonical" href="https://yumikasoftware.com/motofolio/">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://yum1k4.github.io/motofolio/">
+  <meta property="og:url" content="https://yumikasoftware.com/motofolio/">
   <meta property="og:title" content="Motofolio — Car, Motorcycle &amp; EV Service Book">
   <meta property="og:description" content="Log maintenance, fuel or EV charging, part warranties, and tax renewals in seconds. Free for 2 vehicles, ad-free, and offline-first.">
-  <meta property="og:image" content="https://yum1k4.github.io/motofolio/assets/og-banner.png">
+  <meta property="og:image" content="https://yumikasoftware.com/motofolio/assets/og-banner.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Motofolio Instrument Cluster preview showing a scooter technical profile, radial service gauge, and rolling odometer">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Motofolio — Car, Motorcycle &amp; EV Service Book">
   <meta name="twitter:description" content="Log maintenance, fuel or EV charging, part warranties, and tax renewals in seconds. Free for 2 vehicles, ad-free, and offline-first.">
-  <meta name="twitter:image" content="https://yum1k4.github.io/motofolio/assets/og-banner.png">
+  <meta name="twitter:image" content="https://yumikasoftware.com/motofolio/assets/og-banner.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
@@ -44,11 +44,12 @@
     "operatingSystem": "Android, iOS",
     "applicationCategory": "UtilitiesApplication",
     "description": "Offline-first vehicle service book, fuel and EV charging log, tax reminder, and resale passport PDF for motorcycles, cars, and EVs.",
-    "url": "https://yum1k4.github.io/motofolio/",
+    "url": "https://yumikasoftware.com/motofolio/",
     "publisher": {
       "@type": "Organization",
       "name": "Yumika Software",
-      "email": "mailto:yumikasoftware@gmail.com"
+      "url": "https://yumikasoftware.com/",
+      "email": "mailto:support@yumikasoftware.com"
     }
   }
   </script>
@@ -58,7 +59,7 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="./index.html">
+      <a class="brand" href="./">
         <img class="brand-icon" src="./assets/icon.png" alt="" width="32" height="32" aria-hidden="true">
         <span class="brand-text">
           <span class="brand-name">Motofolio</span>
@@ -72,7 +73,7 @@
           <li><a href="#story" data-i18n="nav_story">How it works</a></li>
           <li><a href="#pricing" data-i18n="nav_pricing">Pricing</a></li>
           <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
-          <li><a href="./privacy.html" data-i18n="nav_privacy">Privacy</a></li>
+          <li><a href="./privacy/" data-i18n="nav_privacy">Privacy</a></li>
         </ul>
       </nav>
 
@@ -690,7 +691,7 @@
 
           <button type="submit" class="btn btn-primary" style="width: 100%;" data-i18n="wl_submit">Join Waitlist</button>
           <div id="wl-status" class="form-status" hidden></div>
-          <p class="form-hint" data-i18n="wl_direct">Prefer email? Write directly to yumikasoftware@gmail.com.</p>
+          <p class="form-hint" data-i18n="wl_direct">Prefer email? Write directly to support@yumikasoftware.com.</p>
         </form>
       </div>
     </section>
@@ -700,16 +701,17 @@
     <div class="container footer-inner">
       <p style="margin: 0;" data-i18n="footer_copy">© 2026 Yumika Software. Motofolio is in pre-launch development.</p>
       <div class="footer-links">
-        <a href="./privacy.html" data-i18n="footer_privacy">Privacy Policy</a>
-        <a href="./terms.html" data-i18n="footer_terms">Terms of Use</a>
-        <a href="mailto:yumikasoftware@gmail.com">yumikasoftware@gmail.com</a>
+        <a href="https://yumikasoftware.com/">Yumika Software</a>
+        <a href="./privacy/" data-i18n="footer_privacy">Privacy Policy</a>
+        <a href="./terms/" data-i18n="footer_terms">Terms of Use</a>
+        <a href="mailto:support@yumikasoftware.com">support@yumikasoftware.com</a>
       </div>
     </div>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js" defer></script>
+  <script src="./vendor/gsap.min.js" defer></script>
+  <script src="./vendor/ScrollTrigger.min.js" defer></script>
+  <script src="./vendor/lucide.min.js" defer></script>
   <script src="./vehicles-svg.js" defer></script>
   <script src="./app.js" defer></script>
 </body>
